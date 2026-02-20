@@ -1,4 +1,4 @@
-﻿Public Class Sale
+﻿Public Class Sale_sale
     Dim ProductID As Integer
     Dim Price As Decimal
     Dim Discount As Decimal

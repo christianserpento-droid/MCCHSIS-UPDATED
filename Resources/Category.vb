@@ -16,7 +16,7 @@
         Return True
     End Function
 
-    Public Function Update() As Boolean
+    Public Function Edit() As Boolean
         ' Code to update the category data in a database or file
         ' This is just a placeholder and should be replaced with actual implementation
         Return True

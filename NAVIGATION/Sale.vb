@@ -1,5 +1,3 @@
-﻿Public Class Sale
-    Private Sub Sale_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+﻿Partial Public Class Sale
 
-    End Sub
 End Class
